@@ -1,0 +1,22 @@
+# use these models to add time-dependence to a parameter in a 2D model
+# (available functions info: /src/trspecfit/functions/time.py)
+
+# use this to define an empty subcycle in a mcp.Dynamics model
+ModelNone:
+    none: {}
+             
+MonoExpPos:
+    # expFun(t, A, tau, t0, y0)
+    expFun:
+        A: [1, True, 1E-3, 5]
+        tau: [2, True, 1E-1, 10]
+        t0: [0, False, 0, 1]
+        y0: [0, False, 0, 1]
+
+MonoExpNeg:
+    # expFun(t, A, tau, t0, y0)
+    expFun:
+        A: [-2, True, -5, -1E-3]
+        tau: [3, True, 1E-1, 10]
+        t0: [0, False, 0, 1]
+        y0: [0, False, 0, 1]
